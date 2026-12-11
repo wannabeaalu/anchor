@@ -1,0 +1,5 @@
+# Anchor TUI configuration.
+
+[ui]
+# Available themes: "warm-mocha", "catppuccin-mocha", "gruvbox-dark", "rose-pine", or "nord".
+theme = "gruvbox-dark"
